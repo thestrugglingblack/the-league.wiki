@@ -5,6 +5,7 @@
 
 ### React Resources
 [React-D3](https://github.com/react-d3)
+[Simple React Router v4 Tutorial](https://medium.com/@pshrmn/a-simple-react-router-v4-tutorial-7f23ff27adf)
 
 ### Other Resources
 * [API NFL Documentation](https://api.nfl.com/docs/global/endpoints/index.html)
