@@ -3,5 +3,8 @@
 * [Build a Restful JSON API with Rails 5 Part One](https://scotch.io/tutorials/build-a-restful-json-api-with-rails-5-part-one)
 ### Node.js Resources
 
+### React Resources
+[React-D3](https://github.com/react-d3)
+
 ### Other Resources
 * [API NFL Documentation](https://api.nfl.com/docs/global/endpoints/index.html)
